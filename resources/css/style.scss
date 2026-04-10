@@ -1,0 +1,42 @@
+// resources/css/style.scss
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,900&display=swap');
+
+// Ensure these point to your node_modules
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import 'bootstrap/scss/functions';
+@import './variables'; // Your uploaded _variables.scss
+@import 'bootstrap/scss/bootstrap';
+@import './custom'; // Your uploaded _custom.scss
+
+// Add this to fix Inertia/React specific layout issues if any
+#app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; // Fixed the typo "sculflex"
+    width: 100%; // Force full width
+}
+
+main {
+    flex: 1 0 auto;
+    width: 100%; // Ensure main content doesn't shrink
+}
+
+.contact-form-wrapper {
+    background: $gray-50;
+    padding: 40px;
+    border: 1px solid $gray-100;
+
+    .form-control {
+        border-color: $gray-200;
+        &:focus {
+            border-color: $primary;
+            box-shadow: none;
+        }
+    }
+}
+
+#map {
+    height: 400px;
+    width: 100%;
+    background: #eee; // Placeholder if Google Maps API isn't loaded
+}

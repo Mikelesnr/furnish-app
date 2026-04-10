@@ -1,0 +1,60 @@
+// resources/css/_custom.scss
+
+/* Corrected Navbar Classes */
+.navbar-custom {
+    background-color: $white !important;
+    border-bottom: 1px solid $gray-100;
+    width: 100%;
+
+    .navbar-nav {
+        line-height: 1;
+        .nav-item {
+            .nav-link {
+                font-size: 0.875rem;
+                text-transform: uppercase;
+                padding: 0.75rem 1rem;
+                color: $gray-700;
+                font-weight: 500;
+                transition: color 0.3s ease;
+
+                &:hover,
+                &.active {
+                    color: $primary; // $primary is #000 in your variables
+                }
+            }
+        }
+    }
+}
+
+/* Force mobile menu visibility */
+.navbar-toggler {
+    border: none;
+    padding: 0;
+    &:focus {
+        box-shadow: none;
+    }
+}
+.text-xs {
+    font-size: $font-xs;
+}
+
+.btn-icon {
+    height: 3rem;
+    width: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer {
+    color: $gray-600;
+    .ft-links {
+        color: $gray-600;
+        &:hover {
+            color: $white;
+        }
+    }
+}
+
+@import './swiper/swiper';
+@import './utilities';
